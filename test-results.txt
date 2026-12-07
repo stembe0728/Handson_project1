@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/stembe615/Desktop/Handson_Project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/stembe615/Desktop/Handson_Project
+plugins: anyio-4.16.0
+collecting ... collected 11 items
+
+tests/test_device_service.py::test_registers_device PASSED               [  9%]
+tests/test_device_service.py::test_duplicate_registration_raises_error PASSED [ 18%]
+tests/test_device_service.py::test_lists_devices PASSED                  [ 27%]
+tests/test_device_service.py::test_retrieves_existing_device PASSED      [ 36%]
+tests/test_device_service.py::test_missing_device_raises_error PASSED    [ 45%]
+tests/test_device_service.py::test_updates_existing_device_status PASSED [ 54%]
+tests/test_device_service.py::test_initial_offline_registration_has_no_alert PASSED [ 63%]
+tests/test_device_service.py::test_online_to_offline_creates_one_alert PASSED [ 72%]
+tests/test_device_service.py::test_repeated_offline_update_does_not_create_alert PASSED [ 81%]
+tests/test_device_service.py::test_offline_to_online_does_not_create_alert PASSED [ 90%]
+tests/test_device_service.py::test_second_offline_transition_creates_another_alert PASSED [100%]
+
+============================== 11 passed in 0.10s ==============================
